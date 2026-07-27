@@ -1,0 +1,1 @@
+print("Parabéns! O Python está funcionando.")
